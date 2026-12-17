@@ -1,14 +1,14 @@
-const CACHE='watch-v15759';
+const CACHE='watch-v15760';
 const CORE=[
- './styles.css?v=15759',
- './responsive-v63.css?v=15759',
- './ui-v65.css?v=15759',
- './app.js?v=15759',
- './ktv_singers.js?v=15759',
- './ktv_songs.js?v=15759',
- './ktv-simple.css?v=15759',
- './ktv-simple.js?v=15759',
- './ktv-review-lyrics.js?v=15759',
+ './styles.css?v=15760',
+ './responsive-v63.css?v=15760',
+ './ui-v65.css?v=15760',
+ './app.js?v=15760',
+ './ktv_singers.js?v=15760',
+ './ktv_songs.js?v=15760',
+ './ktv-simple.css?v=15760',
+ './ktv-simple.js?v=15760',
+ './ktv-review-lyrics.js?v=15760',
  './manifest.webmanifest'
 ];
 

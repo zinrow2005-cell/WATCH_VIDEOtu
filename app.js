@@ -1,5 +1,5 @@
-var APP_VERSION='1.5.7.40';
-var APP_BUILD='15691';
+var APP_VERSION='1.5.7.60';
+var APP_BUILD='15760';
 var watchFullscreenScrollY=0;
 var miniPlayerSuppressUntil=0;
 (function(){
